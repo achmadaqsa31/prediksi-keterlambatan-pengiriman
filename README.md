@@ -7,9 +7,9 @@ Proyek kelompok yang memprediksi apakah sebuah pesanan **berisiko terlambat diki
 
 | Anggota | Peran | Fase CRISP-DM | Reviewer PR |
 |---|---|---|---|
-| **Anggota 1** – _(nama, @username)_ | Project Lead, Business & Deployment | 1. Business Understanding, 6. Deployment | Anggota 2 |
-| **Anggota 2** – _(nama, @username)_ | Data Analyst | 2. Data Understanding, 3. Data Preparation | Anggota 3 |
-| **Anggota 3** – _(nama, @username)_ | ML Engineer | 4. Modeling, 5. Evaluation | Anggota 1 |
+| **Anggota 1** – [@achmadaqsa31](https://github.com/achmadaqsa31) | Project Lead, Business & Deployment | 1. Business Understanding, 6. Deployment | Anggota 2 |
+| **Anggota 2** – [@aulyapopi18](https://github.com/aulyapopi18) | Data Analyst | 2. Data Understanding, 3. Data Preparation | Anggota 3 |
+| **Anggota 3** – [@cyrillaryd](https://github.com/cyrillaryd) | ML Engineer | 4. Modeling, 5. Evaluation | Anggota 1 |
 
 Rincian tugas, checklist, jadwal, dan aturan Git ada di **[docs/PEMBAGIAN_TUGAS.md](docs/PEMBAGIAN_TUGAS.md)**.
 
